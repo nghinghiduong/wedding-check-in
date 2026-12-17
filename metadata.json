@@ -1,0 +1,6 @@
+{
+  "name": "Mohammed & Nghi — Wedding Boarding Pass",
+  "description": "Digital Passport & Boarding Pass seating check-in, Regency Ballroom floor plan, facility guide, and evening flight schedule for Mohammed Hussein & Nghi Duong (Dec 27, 2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
